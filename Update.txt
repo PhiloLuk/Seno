@@ -12,5 +12,5 @@ CHANGELOG:
 - Cleaned up Seno Vault autofill popup (Chromium-style saved account suggestions only, removed Unlock/Strong Password prompts from fields)
 - Skipped duplicate "Save password?" prompt when exact credentials are already saved
 - Added external URL forwarding to open links in the existing Seno window instead of launching a new instance
-- Skipped auto-syncing pre-installed extensions when opening Incognito
+- Skipped auto-syncing pre-installed extensions when opening Incognito.
 - Added auto-close when the USB/vault file is removed (in both Seno Browser and Seno Vault extension)  

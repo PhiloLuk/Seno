@@ -2,7 +2,7 @@ VERSION: 1.1.4
 MANDATORY: false
 URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build3.zip
 TITLE: Seno v1.1.4
-CHANGELOG:
+CHANGELOG: 
 - Restored built-in extensions to regular extension behavior with Disabled as the default state
 - Enforced immediate browser closure without warning in external browsers if vault.enc is deleted or missing
 - Fixed automatic inline autofill for saved passwords, emails, and phone numbers on matching sites without clicking the key icon

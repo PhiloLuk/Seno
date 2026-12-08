@@ -4,5 +4,5 @@ URL: https://www.mediafire.com/file/z5z8sactito0edj/SENO_Build+v1.1.2.rar/file
 TITLE: Seno v1.1.2 — Security & UX Update
 CHANGELOG:
 - Fixed window restore & minimize freeze
-- Added instant auto-fill on email focus
+- Added instant auto-fill on email focus 
 - Integrated Seno Vault as a built-in extension

@@ -3,7 +3,7 @@ MANDATORY: true
 URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build.zip
 TITLE: Seno v1.1.4
 CHANGELOG: 
-- Added one-click Ultra-Light Mode toggle (disables extensions, hides extra toolbar features, freezes background tabs)
+- Added one-click Ultra-Light Mode toggle (disables extensions, hides extra toolbar features, freezes background tabs) 
 - Set Hard Freeze as the default tab mode with instant resume without page reload
 - Preserved per-tab modes (Freeze, Keep Alive, Normal) when switching tabs
 - Added automatic background freeze & memory trim on window deactivate (keeps Normal audio & Keep Alive tabs active in normal mode)

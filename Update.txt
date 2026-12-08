@@ -1,6 +1,6 @@
 VERSION: 1.1.3
 MANDATORY: true
-URL: https://github.com/PhiloLuk/Seno/releases/download/1.1.3/SENO_Build.zip
+URL: https://github.com/PhiloLuk/Seno/releases/download/1.1.3/SENO_Build.rar
 TITLE: Seno v1.1.3 
 CHANGELOG:
 - Added one-click Ultra-Light Mode toggle (keeps AdGuard/AdBlock active, disables other extensions & hides extra toolbar features)

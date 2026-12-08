@@ -1,7 +1,7 @@
-VERSION: 1.1.3
+VERSION: 1.1.4
 MANDATORY: true
 URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build.zip
-TITLE: Seno v1.1.3
+TITLE: Seno v1.1.4
 CHANGELOG: 
 - Added one-click Ultra-Light Mode toggle (disables extensions, hides extra toolbar features, freezes background tabs)
 - Set Hard Freeze as the default tab mode with instant resume without page reload

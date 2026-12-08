@@ -1,5 +1,5 @@
 VERSION: 1.1.4
-MANDATORY: false
+MANDATORY: true
 URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build4.zip
 TITLE: Seno v1.1.4
 CHANGELOG: 

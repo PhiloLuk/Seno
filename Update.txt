@@ -1,16 +1,19 @@
 VERSION: 1.1.4
 MANDATORY: true
-URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build2.zip
+URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build3.zip
 TITLE: Seno v1.1.4
-CHANGELOG: 
-- Added one-click Ultra-Light Mode toggle (disables extensions, hides extra toolbar features, freezes background tabs) 
-- Set Hard Freeze as the default tab mode with instant resume without page reload
-- Preserved per-tab modes (Freeze, Keep Alive, Normal) when switching tabs
-- Added automatic background freeze & memory trim on window deactivate (keeps Normal audio & Keep Alive tabs active in normal mode)
-- Paused video/audio before suspending tabs on Freeze/Hard Freeze
-- Made built-in extensions toggleable and disabled by default
-- Cleaned up Seno Vault autofill popup (Chromium-style saved account suggestions only, removed Unlock/Strong Password prompts from fields)
-- Skipped duplicate "Save password?" prompt when exact credentials are already saved
-- Added external URL forwarding to open links in the existing Seno window instead of launching a new instance
-- Skipped auto-syncing pre-installed extensions when opening Incognito.
-- Added auto-close when the USB/vault file is removed (in both Seno Browser and Seno Vault extension),
+CHANGELOG:
+- Restored built-in extensions to regular extension behavior with Disabled as the default state
+- Enforced immediate browser closure without warning in external browsers if vault.enc is deleted or missing
+- Fixed automatic inline autofill for saved passwords, emails, and phone numbers on matching sites without clicking the key icon
+- Removed repeated vault master password prompts when viewing, copying, or editing saved passwords
+- Fixed automatic two-way sync for history, bookmarks, and passwords in external browsers, including auto-write to vault.enc via MV3 Offscreen Document
+- Preserved empty/nameless bookmark titles across vault.enc normalization and browser sync
+- Added offline Export HTML + Icons (embedding Base64 favicons directly into exported bookmarks HTML)
+- Added automatic GitHub extension update polling and one-click manual update check (seno ex.txt) for local bundle, Chrome/Edge, and Firefox
+- Replaced bookmark icon warmup tab/window opening with 100% silent background fetch() caching across Bookmarks Bar and all nested folders (0 tabs/windows opened, Base64 storage, live 0%-100% progress, and host_permissions support)
+- Added live chrome.storage.onChanged bookmark icon refresh in popup.js and vault.js and bumped built-in extension bundle to 1.0.16
+- Added modular Sidebar Messenger & Web Panel (sidebar_enabled = false by default for 0 MB RAM / 0% CPU / 0 GPU when disabled, with live toggle in Settings -> General)
+- Added built-in presets with custom vector icons (WhatsApp Web, Messenger, Telegram Web, Discord) and + button for custom web apps with automatic FaviconChanged PNG caching on first open
+- Implemented lazy on-demand WebView2 instantiation, strict 20-second cooldown timer, Deep Freeze state (unloading DOM/JS/GPU while listening silently for Red Dot badges only, suppressing OS toasts and sounds), and 0 MB teardown for unauthenticated services
+- Added right-click service context menu (Disable/Enable, Reload, Clear Session, Remove) and Pin / Unpin toggle (Split-View vs Overlay auto-collapse)

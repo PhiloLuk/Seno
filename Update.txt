@@ -1,5 +1,5 @@
 VERSION: 1.1.2
-MANDATORY: true
+MANDATORY: false
 URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.2/SENO_Build.v1.1.2.zip
 TITLE: Seno v1.1.2 — Security & UX Update
 CHANGELOG:

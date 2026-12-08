@@ -1,6 +1,6 @@
 VERSION: 1.1.4
 MANDATORY: false
-URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build3.zip
+URL: https://github.com/PhiloLuk/Seno/releases/download/v1.1.4/SENO_Build4.zip
 TITLE: Seno v1.1.4
 CHANGELOG: 
 - Restored built-in extensions to regular extension behavior with Disabled as the default state

@@ -1,6 +1,6 @@
 VERSION: 1.1.2
 MANDATORY: true
-URL: https://www.mediafire.com/file/z5z8sactito0edj/SENO_Build+v1.1.2.rar/file
+URL: https://www.mediafire.com/file/u168f7d5wcdzc3z/SENO_Build+v1.1.2.zip
 TITLE: Seno v1.1.2 — Security & UX Update
 CHANGELOG:
 - Fixed window restore & minimize freeze

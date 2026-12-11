@@ -17,3 +17,4 @@ CHANGELOG:
 - Added built-in presets with custom vector icons (WhatsApp Web, Messenger, Telegram Web, Discord) and + button for custom web apps with automatic FaviconChanged PNG caching on first open
 - Implemented lazy on-demand WebView2 instantiation, strict 20-second cooldown timer, Deep Freeze state (unloading DOM/JS/GPU while listening silently for Red Dot badges only, suppressing OS toasts and sounds), and 0 MB teardown for unauthenticated services
 - Added right-click service context menu (Disable/Enable, Reload, Clear Session, Remove) and Pin / Unpin toggle (Split-View vs Overlay auto-collapse)
+- fix home page

@@ -6,3 +6,11 @@ CHANGELOG:
 -fix download ex
 -new option for minimize tab
 -fix lagging in issue
+-Fixed an issue where tabs and bookmarks could not be moved via drag-and-drop.
+-Fixed an issue causing windows to freeze when left inactive for long periods.
+-Resolved several performance-related issues.
+-Added color themes for the browser.
+-Reorganized and refined the settings menu for a more professional layout.
+-Added a small, floating on-screen keyboard (overlay).
+-Enabled the option to add a bookmark by right-clicking directly on a link and selecting the "add" option.
+-Added a small "copy" button that appears when text is selected.

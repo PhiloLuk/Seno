@@ -1,6 +1,6 @@
 VERSION: 1.4.5
 MANDATORY: false
-URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.5/SENO_update.zip
+URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.5
 TITLE: Seno v1.4.5 
 CHANGELOG: 
 -fix download ex

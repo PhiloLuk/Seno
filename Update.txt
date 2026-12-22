@@ -19,3 +19,4 @@ CHANGELOG:
 -Added DNS customization, including pre-configured default settings.
 -Fixed the ability to resume interrupted or corrupted downloads.
 -Increased file download speeds within the browser.
+ 

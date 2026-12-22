@@ -1,6 +1,6 @@
 VERSION: 1.4.5
-MANDATORY: false
-URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.5
+MANDATORY: true
+URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.5/SENO_update.zip
 TITLE: Seno v1.4.5 
 CHANGELOG: 
 -fix download ex
@@ -9,8 +9,13 @@ CHANGELOG:
 -Fixed an issue where tabs and bookmarks could not be moved via drag-and-drop.
 -Fixed an issue causing windows to freeze when left inactive for long periods.
 -Resolved several performance-related issues.
--Added color themes for the browser.
 -Reorganized and refined the settings menu for a more professional layout.
 -Added a small, floating on-screen keyboard (overlay).
 -Enabled the option to add a bookmark by right-clicking directly on a link and selecting the "add" option.
 -Added a small "copy" button that appears when text is selected.
+-Added a themes feature in the settings.
+-Added the ability to open two pages within a single tab.
+-Added browser shortcuts, with options for users to customize them to their preference.
+-Added DNS customization, including pre-configured default settings.
+-Fixed the ability to resume interrupted or corrupted downloads.
+-Increased file download speeds within the browser.

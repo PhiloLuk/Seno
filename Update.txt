@@ -1,7 +1,7 @@
-VERSION: 1.4.5
+VERSION: 1.4.8
 MANDATORY: true
-URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.7/SENO_update.zip
-TITLE: Seno v1.4.5 
+URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.8/SENO_update.zip
+TITLE: Seno v1.4.8
 CHANGELOG: 
 -fix download ex
 -new option for minimize tab

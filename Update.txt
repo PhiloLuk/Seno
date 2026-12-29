@@ -1,6 +1,6 @@
 VERSION: 1.4.8
 MANDATORY: true
-URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.8/SENO_update.zip
+URL: https://github.com/PhiloLuk/Seno/releases/download/1.4.8/SENO_Build.zip
 TITLE: Seno v1.4.8
 CHANGELOG: 
 
